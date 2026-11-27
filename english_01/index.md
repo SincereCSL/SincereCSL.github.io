@@ -22,6 +22,16 @@
    - [Educated:你当像鸟飞往你的山 蓝思值为：870](https://hub.lexile.com/find-a-book/book-details/9780399590504) 
    - [Elon Musk:硅谷钢铁侠 蓝思值为：1200](https://hub.lexile.com/find-a-book/book-details/9780062301239) 
 
+### EF 英孚教育（EF Education First）
+
+- **[EF Education First 官网](https://www.ef.com)** —— 1965年创立于瑞典的全球知名国际教育机构，专注于语言培训、海外游学、文化交流与学位课程
+- **[EF SET 标准英语测试](https://www.efset.org)** —— EF推出的免费在线标准化英语水平测试，严格对标欧洲共同语言参考标准（CEFR A1–C2），并可换算参考雅思（IELTS）与托福（TOEFL）成绩，适合用于阶段性学习评估：
+  - **15分钟快速测试（Quick Check）**：快速诊断阅读与听力基础水平，适合日常自测定位
+  - **自适应证书测试（50分钟 / 90分钟）**：全面评估阅读、听力及口语、写作能力，完成后可获得官方英语水平认证证书（支持直接添加至 LinkedIn）
+- **免费英语学习资料库（English Resources）** —— 官网内置系统的英语语法指南（Grammar Guide）、按词频整理的英语高频核心词汇表（如最常用100/1000/3000词）以及地道习语解析，适合作为日常自学工具书
+- **EF English Live 在线英语课程** —— 全天候24小时在线外教平台，结合 *Efekta Method™* 互动学习法，提供真人外教1对1私教课、小班口语会话课，涵盖通用英语、商务英语与职场沟通等方向
+- **海外沉浸式游学与语言校区** —— 在全球多个英语母语国家设有语言中心，提供短期海外游学、密集语言强化与跨文化交流项目；此外每年定期发布《EF EPI 全球英语熟练度指标》报告
+
 ### 学习资源
 
 - **[BBC Learning English](https://www.bbc.co.uk/learningenglish/english/course/eiam)** - BBC官方英语学习平台，内容权威且系统
