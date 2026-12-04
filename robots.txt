@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sincerecsl.github.io/sitemap.xml
